@@ -1,0 +1,8 @@
+column	required	description
+bundle_id	yes	Unique report bundle identifier
+created_by	yes	Creator attribution
+created_date	yes	Bundle creation date
+input_data_type	yes	Input data type, such as genotype_txt, plink, vcf, wes, or wgs
+declared_genome_build	yes	Declared genome build, such as GRCh37, GRCh38, or unknown
+sample_data_policy	yes	Whether data are synthetic, public, de-identified, or restricted
+notes	no	Additional notes

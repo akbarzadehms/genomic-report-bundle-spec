@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this repository or adapt the report bundle specification, please cite it."
+title: "Genomic Report Bundle Specification"
+authors:
+  - family-names: "Akbarzadeh"
+    given-names: "Mahdi"
+version: "0.1.0"
+date-released: "2026-06-10"
+repository-code: "https://github.com/akbarzadehms/genomic-report-bundle-spec"
+license: "MIT"

@@ -1,0 +1,6 @@
+column	required	description
+check_id	yes	Unique harmonization check identifier
+check_name	yes	Human-readable check name
+status	yes	PASS, WARN, SKIP, FAIL, or BLOCK
+metric_value	no	Observed value
+interpretation	yes	Technical interpretation of the check

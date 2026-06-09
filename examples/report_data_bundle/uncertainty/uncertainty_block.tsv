@@ -1,0 +1,5 @@
+uncertainty_id	domain	severity	statement
+U001	Genotype QC	low	Synthetic input passed minimal QC checks, but real workflows require platform-specific validation.
+U002	Harmonization	medium	Ambiguous strand variants may require allele-frequency-aware resolution.
+U003	PRS	high	PRS interpretation is not reportable without population-specific validation and calibration.
+U004	Ancestry	medium	Ancestry context is dependent on the selected reference panel and should not be interpreted as deterministic identity.

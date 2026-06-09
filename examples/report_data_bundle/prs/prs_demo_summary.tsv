@@ -1,0 +1,2 @@
+trait	prs_available	validation_status	calibration_status	interpretation
+TraitA	yes	not_validated	not_available	PRS module is skipped because clinical-grade validation is not available in this synthetic bundle.

@@ -1,0 +1,5 @@
+module_id	module_name	status	reportable	reason	output_path
+MOD_QC	Genotype QC	PASS	yes	QC summary is complete and reportable.	qc/qc_status.tsv
+MOD_PGX	Pharmacogenomics	WARN	yes	Synthetic PGx module is reportable with demonstration limitations.	pgx/pgx_demo_summary.tsv
+MOD_PRS	Polygenic risk score validation	SKIP	no	PRS validation requires phenotype or external validation data.	prs/prs_demo_summary.tsv
+MOD_ANC	Ancestry context	WARN	yes	Reference-panel-dependent interpretation requires explicit uncertainty statement.	ancestry/ancestry_demo_summary.tsv

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Genomic Report Bundle Demo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: Arial, sans-serif; margin: 40px; line-height: 1.6; color: #222; }
+    header { border-bottom: 2px solid #222; margin-bottom: 24px; }
+    h1 { margin-bottom: 4px; }
+    h2 { margin-top: 28px; border-bottom: 1px solid #ddd; padding-bottom: 4px; }
+    table { border-collapse: collapse; width: 100%; margin: 12px 0 24px 0; }
+    th, td { border: 1px solid #ddd; padding: 8px; vertical-align: top; }
+    th { background: #f2f2f2; text-align: left; }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 12px; background: #eee; font-weight: bold; }
+    .warning { background: #fff3cd; padding: 12px; border: 1px solid #ffeeba; }
+    .small { color: #555; font-size: 0.95em; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Genomic Report Bundle Demo</h1>
+  <p><strong>Created by:</strong> Mahdi Akbarzadeh</p>
+  <p class="small">Synthetic demonstration only. Not intended for clinical or customer-facing decision-making.</p>
+</header>
+<section>
+  <h2>Overall Render Decision</h2>
+  <p><span class="badge">TECHNICAL_ONLY</span></p>
+  <p>This demonstration report can be rendered as a technical example, but clinical or customer-facing claims are not allowed.</p>
+</section>
+<section>
+  <h2>Module Status Summary</h2>
+  <table>
+    <thead><tr><th>Module</th><th>Status</th><th>Reportable</th><th>Reason</th></tr></thead>
+    <tbody>
+      <tr><td>Genotype QC</td><td>PASS</td><td>Yes</td><td>QC summary is complete and reportable.</td></tr>
+      <tr><td>Pharmacogenomics</td><td>WARN</td><td>Yes</td><td>Synthetic PGx module is reportable with demonstration limitations.</td></tr>
+      <tr><td>Polygenic Risk Score Validation</td><td>SKIP</td><td>No</td><td>PRS validation requires phenotype or external validation data.</td></tr>
+      <tr><td>Ancestry Context</td><td>WARN</td><td>Yes</td><td>Reference-panel-dependent interpretation requires explicit uncertainty statement.</td></tr>
+    </tbody>
+  </table>
+</section>
+<section>
+  <h2>Key Uncertainty Statements</h2>
+  <ul>
+    <li>Ambiguous strand variants may require allele-frequency-aware resolution.</li>
+    <li>PRS interpretation is not reportable without population-specific validation and calibration.</li>
+    <li>Ancestry context is dependent on the selected reference panel and should not be interpreted as deterministic identity.</li>
+  </ul>
+</section>
+<section class="warning">
+  <h2>Limitations</h2>
+  <p>This report uses synthetic demonstration data only. It is not intended for medical decision-making, clinical interpretation, or consumer-facing genetic claims.</p>
+</section>
+<footer><p class="small">Created by: Mahdi Akbarzadeh</p></footer>
+</body>
+</html>

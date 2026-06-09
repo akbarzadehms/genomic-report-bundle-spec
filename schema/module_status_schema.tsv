@@ -1,0 +1,7 @@
+column	required	description
+module_id	yes	Unique reporting module identifier
+module_name	yes	Human-readable module name
+status	yes	PASS, WARN, SKIP, FAIL, or BLOCK
+reportable	yes	yes or no
+reason	yes	Reason for module status
+output_path	no	Relative path to module output

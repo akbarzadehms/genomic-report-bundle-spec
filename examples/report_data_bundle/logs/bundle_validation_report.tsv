@@ -1,0 +1,20 @@
+check_target	status	message
+manifest/customer_input_manifest.tsv	PASS	Required file exists.
+manifest/customer_input_manifest.tsv	PASS	All required columns are present.
+qc/qc_status.tsv	PASS	Required file exists.
+qc/qc_status.tsv	PASS	All required columns are present.
+qc/qc_status.tsv	PASS	All status values are valid.
+harmonization/harmonization_status.tsv	PASS	Required file exists.
+harmonization/harmonization_status.tsv	PASS	All required columns are present.
+harmonization/harmonization_status.tsv	PASS	All status values are valid.
+module_status/module_status_table.tsv	PASS	Required file exists.
+module_status/module_status_table.tsv	PASS	All required columns are present.
+module_status/module_status_table.tsv	PASS	All status values are valid.
+uncertainty/uncertainty_block.tsv	PASS	Required file exists.
+uncertainty/uncertainty_block.tsv	PASS	All required columns are present.
+limitations/limitations_block.tsv	PASS	Required file exists.
+limitations/limitations_block.tsv	PASS	All required columns are present.
+render_decision/render_decision.tsv	PASS	Required file exists.
+render_decision/render_decision.tsv	PASS	All required columns are present.
+render_decision/render_decision.tsv	PASS	All render modes are valid.
+OVERALL	PASS	Overall status: PASS

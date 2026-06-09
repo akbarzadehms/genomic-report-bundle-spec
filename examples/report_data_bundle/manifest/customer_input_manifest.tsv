@@ -1,0 +1,2 @@
+bundle_id	created_by	created_date	input_data_type	declared_genome_build	sample_data_policy	notes
+DEMO_BUNDLE_001	Mahdi Akbarzadeh	2026-06-10	genotype_txt	GRCh37	synthetic	Synthetic demonstration bundle for portfolio use only.

@@ -1,0 +1,4 @@
+check_id	check_name	status	metric_value	interpretation
+HZ001	Declared genome build	PASS	GRCh37	Genome build was declared in the input manifest.
+HZ002	Ambiguous strand variants	WARN	12 variants	A/T and C/G variants require careful allele-frequency-aware handling in real workflows.
+HZ003	Allele matching status	PASS	97.8% exact or swapped	Most synthetic variants were harmonization-ready.

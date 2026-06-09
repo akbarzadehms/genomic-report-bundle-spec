@@ -1,0 +1,6 @@
+column	required	description
+decision_id	yes	Unique render decision identifier
+render_allowed	yes	yes or no
+render_mode	yes	FULL, LIMITED, TECHNICAL_ONLY, or BLOCKED
+overall_status	yes	PASS, WARN, FAIL, or BLOCK
+reason	yes	Reason for final render decision

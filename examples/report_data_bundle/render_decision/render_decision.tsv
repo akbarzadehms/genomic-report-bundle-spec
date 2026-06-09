@@ -1,0 +1,2 @@
+decision_id	render_allowed	render_mode	overall_status	reason
+RD001	yes	TECHNICAL_ONLY	WARN	Final technical demonstration report can be rendered, but clinical or customer-facing claims are not allowed.

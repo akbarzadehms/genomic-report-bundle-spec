@@ -1,0 +1,6 @@
+limitation_id	domain	statement
+L001	General	This repository uses synthetic demonstration data only.
+L002	Clinical use	Outputs are not intended for medical decision-making.
+L003	Pharmacogenomics	Demonstration PGx rules are simplified and are not clinical guidelines.
+L004	PRS	PRS outputs require external validation, calibration, and population-specific evaluation.
+L005	Ancestry	Ancestry outputs should be interpreted as genetic similarity signals, not definitive ethnicity or origin labels.

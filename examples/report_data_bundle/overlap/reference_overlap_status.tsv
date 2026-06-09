@@ -1,0 +1,3 @@
+check_id	check_name	status	metric_value	interpretation
+OV001	Reference panel overlap	PASS	82.4%	Synthetic input has sufficient overlap with the demonstration reference table.
+OV002	Reportable variant overlap	WARN	67.9%	Some module-specific variants are missing; module-level limitations should be reported.

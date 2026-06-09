@@ -1,0 +1,5 @@
+check_id	check_name	status	metric_value	threshold	interpretation
+QC001	Required columns present	PASS	All required columns present	Required columns must exist	Input file structure is valid.
+QC002	Missing genotype rate	PASS	0.012	<0.05	Missingness is within the acceptable demonstration threshold.
+QC003	Duplicate variant identifiers	WARN	3 duplicates	0 preferred	Duplicate identifiers were detected and should be reviewed before clinical use.
+QC004	Invalid genotype encoding	PASS	0 invalid	0 expected	No invalid genotype encodings were detected in the synthetic input.

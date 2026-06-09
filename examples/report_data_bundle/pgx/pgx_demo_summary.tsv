@@ -1,0 +1,3 @@
+drug	gene	synthetic_genotype	synthetic_phenotype	status	interpretation
+DrugA	GENE1	A/G	Intermediate metabolizer	WARN	Synthetic demonstration only; not a clinical recommendation.
+DrugB	GENE2	C/C	Typical metabolizer	PASS	Synthetic demonstration only; not a clinical recommendation.

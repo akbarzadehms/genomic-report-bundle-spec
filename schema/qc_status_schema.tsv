@@ -1,0 +1,7 @@
+column	required	description
+check_id	yes	Unique QC check identifier
+check_name	yes	Human-readable QC check name
+status	yes	PASS, WARN, SKIP, FAIL, or BLOCK
+metric_value	no	Observed value
+threshold	no	Expected threshold or rule
+interpretation	yes	Technical interpretation of the check
